@@ -1,19 +1,27 @@
 {
-  "name": "face-attendance-system",
+  "name": "face-attendance-app",
   "version": "1.0.0",
-  "description": "Face recognition based attendance system with admin panel and dashboard",
-  "main": "server.js",
+  "type": "module",
+  "description": "Full-Stack Face Recognition Attendance Application with Admin Panel and Mobile Scanner",
+  "main": "server.cjs",
   "scripts": {
-    "start": "node server.js"
+    "start": "node server.cjs",
+    "dev": "vite",
+    "build": "vite build"
   },
   "dependencies": {
-    "@libsql/client": "^0.17.4",
-    "bcryptjs": "^3.0.3",
-    "cookie-parser": "^1.4.7",
-    "exceljs": "^4.4.0",
+    "cors": "^2.8.5",
     "express": "^4.19.2",
-    "googleapis": "^174.0.0",
-    "jsonwebtoken": "^9.0.3",
-    "pdfkit": "^0.19.1"
+    "face-api.js": "^0.22.2",
+    "lucide-react": "^0.395.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-react": "^4.3.1",
+    "autoprefixer": "^10.4.19",
+    "postcss": "^8.4.38",
+    "tailwindcss": "^3.4.4",
+    "vite": "^5.3.1"
   }
 }
